@@ -501,47 +501,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "chef-engine"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "argon2",
- "async-trait",
- "axum",
- "axum-login",
- "brioche-course-contract",
- "brioche-migration",
- "dotenvy",
- "getrandom 0.4.3",
- "http-body-util",
- "image",
- "jiff",
- "quick-xml",
- "reqwest",
- "rustls",
- "schemars",
- "sea-orm",
- "sea-orm-migration",
- "serde",
- "serde_json",
- "serde_path_to_error",
- "sha2 0.10.9",
- "subtle",
- "symphonia",
- "tar",
- "time",
- "tokio",
- "tower",
- "tower-http",
- "tower-sessions",
- "tracing",
- "tracing-subscriber",
- "unicode-normalization",
- "unicode-segmentation",
- "url",
-]
-
-[[package]]
 name = "bumpalo"
 version = "3.20.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -605,6 +564,47 @@ dependencies = [
 ]
 
 [[package]]
+name = "chef-engine"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "argon2",
+ "async-trait",
+ "axum",
+ "axum-login",
+ "brioche-course-contract",
+ "brioche-migration",
+ "dotenvy",
+ "getrandom 0.4.3",
+ "http-body-util",
+ "image",
+ "jiff",
+ "quick-xml",
+ "reqwest",
+ "rustls",
+ "schemars",
+ "sea-orm",
+ "sea-orm-migration",
+ "serde",
+ "serde_json",
+ "serde_path_to_error",
+ "sha2 0.10.9",
+ "subtle",
+ "symphonia",
+ "tar",
+ "time",
+ "tokio",
+ "tower",
+ "tower-http",
+ "tower-sessions",
+ "tracing",
+ "tracing-subscriber",
+ "unicode-normalization",
+ "unicode-segmentation",
+ "url",
+]
+
+[[package]]
 name = "chrono"
 version = "0.4.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -654,9 +654,9 @@ dependencies = [
 
 [[package]]
 name = "cookie"
-version = "0.18.2"
+version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+checksum = "d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a"
 dependencies = [
  "percent-encoding",
  "time",
